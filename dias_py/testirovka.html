@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <title>Wildberries</title>
+  <link rel="icon" href="wb-og-win.jpg" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="header">
+    <div class="location">
+      <a href="dias4.html" style="color: #FFFFFF;"><img src="location-icon.png"><span>Алматы</span></a>
+    </div>
+
+    <div class="logo">wildberries</div>
+
+    <div class="nav-links">
+      <span class="selected">Товары</span>
+      <span>Авиабилеты</span>
+      <span>wibes</span>
+    </div>
+
+    <div class="search-bar">
+      <input type="text" placeholder="найти на wildberries">
+    </div>
+    
+  <a href="dias4.html" class="location2">
+    <img src="location-icon.png" alt="location2-icon">
+    <span>Адресс</span>
+  </a>
+
+    <div class="top-links">
+      <span>Продавайте на wildberries</span>
+      <span>Работа в wildberries</span>
+    </div>
+
+    <div class="currency" id="currencySelector">
+    <div class="currency-display">
+        <img id="currencyFlag" src="flag-icon.png" alt="Flag">
+        <span id="selectedCurrency">KZT</span>
+    </div>
+    <ul class="currency-dropdown" id="currencyDropdown">
+        <li data-code="KZT" data-flag="flag-icon.png">🇰🇿 KZT</li>
+        <li data-code="RUB" data-flag="rus-flag.png">🇷🇺 RUB</li>
+        <li data-code="USD" data-flag="usa-flag.png">🇺🇸 USD</li>
+    </ul>
+    </div>
+
+    <a href="dias1.html" class="user">
+      <img src="profile-icon.png" alt="User Icon">
+      <span>Войти</span>
+    </a>
+
+    <a href="dias5.html" class="cart">
+      <img src="cart-icon.png" alt="Cart Icon">
+      <span>Корзина</span>
+    </a>
+  </header>
+
+  <div class="slider-container">
+    <div class="slider">
+      <div class="slides" id="slides">
+        <div class="slide"><img src="photo2.png" alt="Slide 1"></div>
+        <div class="slide"><img src="photo3.png" alt="Slide 2"></div>
+        <div class="slide"><img src="photo4.png" alt="Slide 3"></div>
+        <div class="slide"><img src="photo5.png" alt="Slide 4"></div>
+      </div>
+
+      <div class="arrow arrow-left" onclick="prevSlide()">
+        <img src="str solga.png">
+      </div>
+      <div class="arrow arrow-right" onclick="nextSlide()">
+        <img src="str onga.png">
+      </div>
+
+      <div class="dots" id="dots"></div>
+    </div>
+  </div>
+
+  <!-- MAIN PRODUCT CARD 1-->
+  <div class="main1">
+    <div class="card">
+      <div class="favorite" id="favorite-heart">
+  <img src="heart.png" alt="жүрек" class="heart-normal">
+  <img src="jurek.png" alt="жүрек hover" class="heart-hover">
+  <img src="violet-heart.png" alt="жүрек full" class="heart-full">
+</div>
+
+
+<a href="dias6.html" class="image-container">
+  <img src="photo1.png" alt="Steel Ball Run" class="product-image">
+        
+  <div class="badge-inside">
+    <div class="badge red">- 24 %</div>
+    <div class="badge orange">распродажа</div>
+  </div>
+</a>
+
+
+      <div class="price-row">
+        <img src="akcia.png" alt="Скидка белгісі" class="akcia-icon">
+        <div class="price">5 290<span>₸</span></div>
+        <div class="old-price">6 790₸</div>
+      </div>
+
+      <div class="title">
+        Steel Ball Run <span class="subtitle">/ Манга ДжоДжо</span>
+      </div>
+
+      <div class="rating">
+        <img src="star.png" alt="star" class="star">
+        <span class="rate">10</span>
+        <span>•</span>
+        <span class="votes">10 оценка</span>
+      </div>
+
+    <button id="add-to-cart-btn" class="delivery">
+      <img src="cart-icon.png"> Завтра
+    </button>
+    </div>
+  </div>
+ <!-- MAIN PRODUCT CARD 2-->
+  <div class="main2">
+    <div class="card">
+      <div class="favorite" id="favorite-heart">
+  <img src="heart.png" alt="жүрек" class="heart-normal">
+  <img src="jurek.png" alt="жүрек hover" class="heart-hover">
+  <img src="violet-heart.png" alt="жүрек full" class="heart-full">
+</div>
+
+<a href="dias6.html" class="image-container">
+  <img src="Jeans0.jpg" alt="Jeans" class="product-image">
+        
+  <div class="badge-inside">
+    <div class="badge red">- 30 %</div>
+    <div class="badge orange">распродажа</div>
+  </div>
+</a>
+      <div class="price-row">
+        <img src="akcia.png" alt="Скидка белгісі" class="akcia-icon">
+        <div class="price">13 230<span>₸</span></div>
+        <div class="old-price">18 900</div>
+      </div>
+
+      <div class="title">
+        Carhatt Jeans <span class="subtitle">/ Jeans</span>
+      </div>
+
+      <div class="rating">
+        <img src="star.png" alt="star" class="star">
+        <span class="rate">7</span>
+        <span>•</span>
+        <span class="votes">10 оценка</span>
+      </div>
+
+    <button id="add-to-cart-btn" class="delivery">
+      <img src="cart-icon.png"> Завтра
+    </button>
+    </div>
+  </div>
+<style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: #f5f5f5;
+    }
+
+    /* HEADER */
+    .header {
+      width: 100%;
+      height: 114px;
+      background: linear-gradient(90deg, #F601FA 32%, #6E24D8 100%);
+      position: relative;
+      padding: 15px 40px;
+      color: white;
+    }
+
+    .location {
+      position: absolute;
+      top: 20px;
+      left: 75px;
+      margin-left: 65px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 14px;
+    }
+
+    .location img {
+      width: 13px;
+      height: 15px;
+      margin-right: 4px;
+    }
+
+    .logo {
+      position: absolute;
+      top: 48px;
+      left: 140px;
+      font-size: 36px;
+      font-family: 'Days One', sans-serif;
+    }
+
+    .nav-links {
+      background: rgba(255, 255, 255, 0.45);
+      border-radius: 20px;
+      padding: 3px 10px;
+      color: #FFFFFF;
+      position: absolute;
+      top: 20px;
+      left: 400px;
+      display: flex;
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .nav-links .selected {
+      background: white;
+      border-radius: 5px;
+      color: #F600FB;
+    }
+
+    .search-bar {
+      position: absolute;
+      top: 47px;
+      left: 400px;
+    }
+
+    .search-bar input {
+      width: 680px;
+      height: 48px;
+      border-radius: 11px;
+      border: none;
+      padding: 0 20px;
+      font-size: 16px;
+      color: #555;
+    }
+
+    .top-links {
+      position: absolute;
+      top: 20px;
+      margin-left: 850px;
+      display: flex;
+      gap: 20px;
+      font-size: 14px;
+      color: #BDBDBD;
+    }
+
+    .currency {
+        position: absolute;
+        top: 75px;
+        left: 1240px;
+        background: rgba(255, 255, 255, 0.45);
+        border-radius: 14px;
+        padding: 5px 5px;
+        color: white;
+        font-size: 14px;
+        font-weight: bold;
+        cursor: pointer;
+        width: 70px;
+        text-align: left;
+        margin-top: -61.5px;
+        }
+
+        .currency-display {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        }
+
+    .currency-display img {
+        object-fit: contain;
+    }
+
+    .currency-dropdown {
+        display: none;
+        position: absolute;
+        top: 40px;
+        left: 0;
+        background-color: white;
+        border-radius: 10px;
+        color: #333;
+        width: 100px;
+        padding: 5px 0;
+        z-index: 10;
+    }
+
+        .currency-dropdown li {
+        padding: 5px 10px;
+        cursor: pointer;
+        list-style: none;
+    }
+
+        .currency-dropdown li:hover {
+        background-color: #f0f0f0;
+    }
+
+    .currency img {
+      width: 20px;
+      height: 20px;
+    }
+
+    .location2 {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #BDBDBD;
+      font-size: 14px;
+      margin-left: 750px;
+      margin-top: 40px;
+    }
+
+    .location2 img {
+      width: 15px;
+      height: 20px;
+      margin-bottom: 4px;
+    }
+
+    .user, .cart {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #BDBDBD;
+      font-size: 14px;
+    }
+
+    .user {
+      margin-left: 900px;
+      margin-top: -40px;
+    }
+
+    .cart {
+      margin-left: 1050px;
+      margin-top: -41.3px;
+    }
+
+    .user img, .cart img {
+      width: 20px;
+      height: 20px;
+      margin-bottom: 4px;
+    }
+
+    /* SLIDER */
+    .slider-container {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      margin-top: 30px;
+    }
+
+    .slider {
+      width: 1448.57px;
+      height: 169px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 25px;
+    }
+
+    .slides {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.5s ease-in-out;
+    }
+
+    .slide {
+      min-width: 100%;
+      height: 100%;
+    }
+
+    .slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 25px;
+    }
+
+    .arrow {
+      width: 49px;
+      height: 49px;
+      background: rgba(255, 255, 255, 0.7);
+      border-radius: 50%;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+    }
+
+    .arrow-left {
+      left: 15px;
+    }
+
+    .arrow-right {
+      right: 15px;
+    }
+
+    .arrow div {
+      width: 22px;
+      height: 17px;
+      background: black;
+      clip-path: polygon(100% 0, 0 50%, 100% 100%);
+    }
+
+    .arrow-left div {
+      transform: rotate(180deg);
+    }
+
+    .dots {
+      position: absolute;
+      bottom: 10px;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      background: #D9D9D9;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
+    .dot.active {
+      background: white;
+    }
+
+    /* MAIN CONTENT - CARD */
+    .main1 {
+      display: flex;
+      justify-content: center;
+      padding: 40px;
+      background-color: #f5f5f5;
+    }
+
+    .card {
+      width: 230px;
+      height: 480px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 10px;
+      position: relative;
+      text-align: left;
+      margin-left: -1237px;
+      margin-top: -10px;
+    }
+
+    .favorite {
+      position: relative;
+      width: 18px;
+      height: 18px;
+      cursor: pointer;
+    }
+
+    .favorite img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 18px;
+      height: 18px;
+      transition: opacity 0.3s ease;
+      margin-left: 190px;
+    }
+
+    .heart-normal {
+      opacity: 1;
+      z-index: 3;
+    }
+
+    .heart-hover {
+      opacity: 0;
+      z-index: 2;
+    }
+
+    .heart-full {
+      opacity: 0;
+      z-index: 1;
+    }
+
+    .favorite:not(.active):hover .heart-normal {
+      opacity: 0;
+    }
+
+    .favorite:not(.active):hover .heart-hover {
+      opacity: 1;
+    }
+
+    .favorite.active .heart-normal,
+    .favorite.active .heart-hover {
+      opacity: 0;
+    }
+
+    .favorite.active .heart-full {
+      opacity: 1;
+    }
+
+
+    .image-container {
+      position: relative;
+    }
+
+    .product-image {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 8px;
+      margin-top: -20px;
+    }
+
+    .badge-inside {
+      position: absolute;
+      bottom: 25px;
+      left: 8px;
+      display: flex;
+      flex-direction: column; /* Бағанмен орналастыру үшін */
+      gap: 5px; /* Бейдждердің арасын 20px ету */
+    }
+
+    .badge {
+      font-size: 11px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      color: white;
+      font-weight: bold;
+      width: fit-content;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2); /* аздап көлеңке */
+    }
+
+    .badge.red {
+      background-color: red;
+    }
+
+    .badge.orange {
+      background-color: orange;
+    }
+
+
+    .akcia-icon {
+      width: 20px;
+      height: 20px;
+      margin-right: 5px;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .price {
+      font-size: 18px;
+      font-weight: bold;
+      color: red;
+    }
+
+    .price span {
+      font-size: 14px;
+    }
+
+    .old-price {
+      font-size: 13px;
+      text-decoration: line-through;
+      color: gray;
+    }
+
+    .title {
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .subtitle {
+      font-weight: normal;
+      color: gray;
+      font-size: 13px;
+    }
+
+    .rating {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      margin: 6px 0;
+      font-size: 13px;
+      color: #555;
+    }
+
+    .rating .star {
+      width: 16px;
+      height: 16px;
+    }
+
+    #add-to-cart-btn {
+      background-color: #A73AFD; /* Виолетовый түс */
+      color: white;
+      font-weight: 600;
+      padding: 10px 70px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      display: inline-flex; /* Иконка мен текст бір қатарда болу үшін */
+      align-items: center;   /* Вертикаль теңестіру */
+      gap: 8px; /* Иконка мен текст арасында аралық */
+      font-size: 14px;
+    }
+
+    #add-to-cart-btn img {
+      width: 16px;
+      height: 16px;
+      margin-top: 10px; /* Иконканы 10px төмен түсіру */
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+       /* MAIN CONTENT - CARD */
+    .main2 {
+      display: flex;
+      justify-content: center;
+      padding: 40px;
+      background-color: #f5f5f5;
+    }
+
+    .card {
+      width: 230px;
+      height: 480px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 10px;
+      position: relative;
+      text-align: left;
+      margin-left: -1237px;
+      margin-top: -10px;
+    }
+
+    .favorite {
+      position: relative;
+      width: 18px;
+      height: 18px;
+      cursor: pointer;
+    }
+
+    .favorite img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 18px;
+      height: 18px;
+      transition: opacity 0.3s ease;
+      margin-left: 190px;
+    }
+
+    .heart-normal {
+      opacity: 1;
+      z-index: 3;
+    }
+
+    .heart-hover {
+      opacity: 0;
+      z-index: 2;
+    }
+
+    .heart-full {
+      opacity: 0;
+      z-index: 1;
+    }
+
+    .favorite:not(.active):hover .heart-normal {
+      opacity: 0;
+    }
+
+    .favorite:not(.active):hover .heart-hover {
+      opacity: 1;
+    }
+
+    .favorite.active .heart-normal,
+    .favorite.active .heart-hover {
+      opacity: 0;
+    }
+
+    .favorite.active .heart-full {
+      opacity: 1;
+    }
+
+
+    .image-container {
+      position: relative;
+    }
+
+    .product-image {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 8px;
+      margin-top: -20px;
+    }
+
+    .badge-inside {
+      position: absolute;
+      bottom: 25px;
+      left: 8px;
+      display: flex;
+      flex-direction: column; /* Бағанмен орналастыру үшін */
+      gap: 5px; /* Бейдждердің арасын 20px ету */
+    }
+
+    .badge {
+      font-size: 11px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      color: white;
+      font-weight: bold;
+      width: fit-content;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2); /* аздап көлеңке */
+    }
+
+    .badge.red {
+      background-color: red;
+    }
+
+    .badge.orange {
+      background-color: orange;
+    }
+
+
+    .akcia-icon {
+      width: 20px;
+      height: 20px;
+      margin-right: 5px;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .price {
+      font-size: 18px;
+      font-weight: bold;
+      color: red;
+    }
+
+    .price span {
+      font-size: 14px;
+    }
+
+    .old-price {
+      font-size: 13px;
+      text-decoration: line-through;
+      color: gray;
+    }
+
+    .title {
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .subtitle {
+      font-weight: normal;
+      color: gray;
+      font-size: 13px;
+    }
+
+    .rating {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      margin: 6px 0;
+      font-size: 13px;
+      color: #555;
+    }
+
+    .rating .star {
+      width: 16px;
+      height: 16px;
+    }
+
+    #add-to-cart-btn {
+      background-color: #A73AFD; /* Виолетовый түс */
+      color: white;
+      font-weight: 600;
+      padding: 10px 70px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      display: inline-flex; /* Иконка мен текст бір қатарда болу үшін */
+      align-items: center;   /* Вертикаль теңестіру */
+      gap: 8px; /* Иконка мен текст арасында аралық */
+      font-size: 14px;
+    }
+
+    #add-to-cart-btn img {
+      width: 16px;
+      height: 16px;
+      margin-top: 10px; /* Иконканы 10px төмен түсіру */
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+  </style>
+
+<script>
+  const slides = document.getElementById('slides');
+  const dotsContainer = document.getElementById('dots');
+  const totalSlides = document.querySelectorAll('.slide').length;
+  let currentIndex = 0;
+
+  function updateSlide() {
+    slides.style.transform = `translateX(-${currentIndex * 100}%)`;
+    document.querySelectorAll('.dot').forEach((dot, index) => {
+      dot.classList.toggle('active', index === currentIndex);
+    });
+  }
+
+  function nextSlide() {
+    currentIndex = (currentIndex + 1) % totalSlides;
+    updateSlide();
+  }
+
+  function prevSlide() {
+    currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+    updateSlide();
+  }
+
+  function createDots() {
+    for (let i = 0; i < totalSlides; i++) {
+      const dot = document.createElement('div');
+      dot.classList.add('dot');
+      if (i === 0) dot.classList.add('active');
+      dot.addEventListener('click', () => {
+        currentIndex = i;
+        updateSlide();
+      });
+      dotsContainer.appendChild(dot);
+    }
+  }
+
+  const favorite = document.getElementById('favorite-heart');
+
+favorite.addEventListener('click', () => {
+  favorite.classList.toggle('active');
+});
+
+ const btn = document.getElementById("add-to-cart-btn");
+
+btn.addEventListener("click", () => {
+  // Батырма жазуын ауыстыру
+  const originalText = btn.textContent;
+  btn.textContent = "Добавлено в корзину";
+  btn.disabled = true;
+
+  // 2 сек. кейін қалпына келтіру
+  setTimeout(() => {
+    btn.textContent = originalText;
+    btn.disabled = false;
+  }, 2000);
+
+  // Продукт инфосын жинау
+  const product = {
+    title: document.querySelector('.title')?.innerText.trim() || "Манга / JoJo's Bizarre Adventure ТОМ 1 Steel Ball Run, Jojo",
+    image: document.querySelector('.product-image')?.getAttribute('src') || "photo1.png",
+    price: document.querySelector('.price')?.innerText.trim() || "6790₸",
+    oldPrice: document.querySelector('.old-price')?.innerText.trim() || "8290₸"
+  };
+
+  // ЛокалСтореджке қосу
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  cart.push(product);
+  localStorage.setItem("cart", JSON.stringify(cart));
+
+  // Келесі бетке өту (қаласаң)
+  window.location.href = 'dias5.html';
+});
+
+  const currencySelector = document.getElementById("currencySelector");
+  const dropdown = document.getElementById("currencyDropdown");
+  const selectedCurrency = document.getElementById("selectedCurrency");
+  const currencyFlag = document.getElementById("currencyFlag");
+
+  currencySelector.addEventListener("click", () => {
+    dropdown.style.display = dropdown.style.display === "block" ? "none" : "block";
+  });
+
+  dropdown.querySelectorAll("li").forEach(item => {
+    item.addEventListener("click", () => {
+      const code = item.getAttribute("data-code");
+      const flag = item.getAttribute("data-flag");
+
+      selectedCurrency.textContent = code;
+      currencyFlag.src = flag;
+      dropdown.style.display = "none";
+    });
+  });
+
+  document.addEventListener("click", function (e) {
+    if (!currencySelector.contains(e.target)) {
+      dropdown.style.display = "none";
+    }
+  });
+  createDots();
+</script>
+
+</body>
+</html>

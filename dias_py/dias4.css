@@ -1,0 +1,77 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f5f5;
+}
+.delivery-container {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  background: white;
+  border-radius: 20px;
+  max-width: 1200px;
+  margin: 30px auto;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.delivery-left {
+  width: 35%;
+}
+/* Қосылған wildberries стилі */
+.wildberries-text {
+  font-size: 26px;
+  font-weight: bold;
+  cursor: pointer;
+  background: linear-gradient(90deg, #F601FA 100%, #6E24D8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  user-select: none;
+  margin-bottom: 20px;
+}
+.wildberries-text:focus {
+  outline: 2px solid #6E24D8;
+  outline-offset: 2px;
+}
+.tabs {
+  display: flex;
+  margin-bottom: 10px;
+}
+.tab {
+  padding: 10px 20px;
+  background: #f2f2f2;
+  border-radius: 10px 10px 0 0;
+  margin-right: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.tab.active {
+  background: white;
+  border-bottom: 2px solid white;
+}
+.search {
+  margin-bottom: 15px;
+}
+.search input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+.address {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+.address span {
+  display: block;
+  color: #888;
+  font-size: 14px;
+}
+.star {
+  color: orange;
+  margin-right: 3px;
+}
+#map {
+  width: 65%;
+  height: 600px;
+  border-radius: 15px;
+}

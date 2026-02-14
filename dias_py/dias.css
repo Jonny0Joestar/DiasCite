@@ -1,0 +1,33 @@
+html, body {
+  margin: 0; padding: 0;
+  height: 100%; width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(90deg, #F601FA 29%, #9747FF 100%);
+  font-family: 'Inter', sans-serif;
+  flex-direction: column;
+    }
+
+.text {
+  font-size: 48px;
+  font-weight: 700;
+  color: white;
+  opacity: 0;
+  transition: opacity 1.5s ease;
+  white-space: nowrap;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+    }
+
+.show {
+  opacity: 1;
+  z-index: 1;
+    }
+
+.hide {
+  opacity: 0;
+  z-index: 0;
+    }

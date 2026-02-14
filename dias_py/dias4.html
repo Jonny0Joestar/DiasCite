@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Wildberries</title>
+  <link rel="icon" href="wb-og-win.jpg" type="image/png">
+  <link rel="stylesheet" href="dias4.css">
+  <script src="https://api-maps.yandex.ru/2.1/?apikey=YOUR_API_KEY&lang=ru_RU" type="text/javascript"></script>
+</head>
+<body>
+<div class="delivery-container">
+  <div class="delivery-left">
+
+    <!-- Wildberries тексі -->
+    <div class="wildberries-text" tabindex="0" role="link" onclick="location.href='dias3.html';" onkeypress="if(event.key==='Enter'){location.href='dias1.html';}">
+      wildberries
+    </div>
+
+    <div class="tabs">
+      <div class="tab active">Пункт выдачи</div>
+      <div class="tab">Курьером</div>
+    </div>
+
+    <div class="search">
+      <input type="text" placeholder="Поиск мест и адресов" />
+    </div>
+
+    <div class="address">
+      <strong>Алматы, мкрн Шугыла 340/35к10</strong>
+      <span><span class="star">★ 5</span> Пункт выдачи • Бесплатно</span>
+    </div>
+    <div class="address">
+      <strong>Алматы, мкрн Шабыт 21</strong>
+      <span><span class="star">★ 5</span> Пункт выдачи • Бесплатно</span>
+    </div>
+    <div class="address">
+      <strong>Алматы, Улица Рыскулова 102/3</strong>
+      <span><span class="star">★ 5</span> Пункт выдачи • Бесплатно</span>
+    </div>
+  </div>
+
+  <div id="map"></div>
+</div>
+<script src="dias4.js"></script>
+</body>
+</html>

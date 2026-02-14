@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wildberries</title>
+  <link rel="icon" href="wb-og-win.jpg" type="image/png">
+  <link rel="stylesheet" href="dias5.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+  <div class="nav-icons"></div> <!-- Сол жаққа -->
+  <a href="dias3.html" class="logo">wildberries</a> <!-- Ортада -->
+  <div class="search"></div> <!-- Ортасында -->
+
+
+      <div class="search">
+        <input type="text" placeholder="найти на wildberries" />
+      </div>
+
+    <div class="nav-icons">
+    <a href="dias4.html" class="nav-item">
+        <img src="location-icon.png" alt="location-icon">
+        <span>Адреса</span>
+    </a>
+    <a href="dias1.html" class="nav-item">
+        <img src="profile-icon.png" alt="User Icon">
+        <span>Войти</span>
+    </a>
+    <div class="nav-item">
+        <img src="cart-icon.png" alt="Cart Icon">
+        <span>Корзина</span>
+    </div>
+    </div>
+
+    </header>
+
+    <div class="product-card">
+      <div class="text-kor">Корзина</div>
+      <img src="photo1.png" alt="JoJo" class="product-image" />
+      <div class="product-info">
+        <div class="product-title">
+          Манга / JoJo's Bizarre Adventure ТОМ 1 Steel Ball Run, Jojo
+        </div>
+      </div>
+
+      <div class="quantity-control">
+        <button class="btn" id="btn-minus">−</button>
+        <div class="quantity-number" id="quantity">1</div>
+        <button class="btn" id="btn-plus">+</button>
+      </div>
+      <div class="product-price">
+        <div id="current-price">5290₸</div>
+        <div class="old-price">6790₸</div>
+      </div>
+    </div>
+
+    <div class="info-block">
+      <h2>Способ доставки</h2>
+      <div class="sub-title">Выбрать адрес доставки</div>
+      <p>Адрес доставки будет выбран после входа в систему.</p>
+    </div>
+
+<div class="horizontal-container">
+  <div class="info-block">
+    <h2>Способ оплаты</h2>
+    <div class="sub-title">Выбрать способ оплаты</div>
+    <p>Оплата будет доступна после входа в систему.</p>
+  </div>
+
+  <div class="side-block">
+    <h2>Мои данные</h2>
+    <p><span>Войти или зарегистрироваться, </span>чтобы оформить заказ</p>
+  </div>
+</div>
+
+      <div class="summary">
+        <div class="summary-item">
+          <div>Товары, 1 шт-</div>
+          <div id="summary-items-price">6790₸</div>
+        </div>
+        <div class="summary-item">
+          <div>Моя скидка</div>
+          <div>-1500₸</div>
+        </div>
+        <div class="summary-item total">
+          <div>Итого</div>
+          <div id="summary-total">5290₸</div>
+        </div>
+        <button class="order-button" id="order-btn" disabled>Заказать</button>
+        <label class="checkbox-container">
+          <input type="checkbox" id="agree-checkbox" />
+          <span>Соглашаюсь с правилами пользования торговой площадкой и возврата</span>
+        </label>
+      </div>
+    </div>
+  </div>
+<script src="dias5.js"></script>
+</body>
+</html>

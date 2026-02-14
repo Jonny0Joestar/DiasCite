@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <title>Wildberries</title>
+  <link rel="icon" href="wb-og-win.jpg" type="image/png">
+  <link rel="stylesheet" href="dias3.css">
+</head>
+<body>
+<header class="header">
+    <div class="location">
+      <a href="dias4.html" style="color: #FFFFFF;"><img src="location-icon.png"><span>Алматы</span></a>
+    </div>
+
+    <div class="logo">wildberries</div>
+
+    <div class="nav-links">
+      <span class="selected">Товары</span>
+      <span>Авиабилеты</span>
+      <span>wibes</span>
+    </div>
+
+    <div class="search-bar">
+      <input type="text" placeholder="найти на wildberries">
+    </div>
+    
+  <a href="dias4.html" class="location2">
+    <img src="location-icon.png" alt="location2-icon">
+    <span>Адресс</span>
+  </a>
+
+    <div class="top-links">
+      <span>Продавайте на wildberries</span>
+      <span>Работа в wildberries</span>
+    </div>
+
+    <div class="currency" id="currencySelector">
+    <div class="currency-display">
+        <img id="currencyFlag" src="flag-icon.png" alt="Flag">
+        <span id="selectedCurrency">KZT</span>
+    </div>
+    <ul class="currency-dropdown" id="currencyDropdown">
+        <li data-code="KZT" data-flag="flag-icon.png">🇰🇿 KZT</li>
+        <li data-code="RUB" data-flag="rus-flag.png">🇷🇺 RUB</li>
+        <li data-code="USD" data-flag="usa-flag.png">🇺🇸 USD</li>
+    </ul>
+    </div>
+
+    <a href="dias1.html" class="user">
+      <img src="profile-icon.png" alt="User Icon">
+      <span>Войти</span>
+    </a>
+
+    <a href="dias5.html" class="cart">
+      <img src="cart-icon.png" alt="Cart Icon">
+      <span>Корзина</span>
+    </a>
+  </header>
+
+  <div class="slider-container">
+    <div class="slider">
+      <div class="slides" id="slides">
+        <div class="slide"><img src="photo2.png" alt="Slide 1"></div>
+        <div class="slide"><img src="photo3.png" alt="Slide 2"></div>
+        <div class="slide"><img src="photo4.png" alt="Slide 3"></div>
+        <div class="slide"><img src="photo5.png" alt="Slide 4"></div>
+      </div>
+
+      <div class="arrow arrow-left" onclick="prevSlide()">
+        <img src="str solga.png">
+      </div>
+      <div class="arrow arrow-right" onclick="nextSlide()">
+        <img src="str onga.png">
+      </div>
+
+      <div class="dots" id="dots"></div>
+    </div>
+  </div>
+
+  <!-- MAIN PRODUCT CARD1 -->
+  <div class="main1">
+    <div class="card">
+      <div class="favorite" id="favorite-heart">
+  <img src="heart.png" alt="жүрек" class="heart-normal">
+  <img src="jurek.png" alt="жүрек hover" class="heart-hover">
+  <img src="violet-heart.png" alt="жүрек full" class="heart-full">
+</div>
+
+
+<a href="dias6.html" class="image-container">
+  <img src="photo1.png" alt="Steel Ball Run" class="product-image">
+        
+  <div class="badge-inside">
+    <div class="badge red">- 24 %</div>
+    <div class="badge orange">распродажа</div>
+  </div>
+</a>
+
+
+      <div class="price-row">
+        <img src="akcia.png" alt="Скидка белгісі" class="akcia-icon">
+        <div class="price">5 290<span>₸</span></div>
+        <div class="old-price">6 790₸</div>
+      </div>
+
+      <div class="title">
+        Steel Ball Run <span class="subtitle">/ Манга ДжоДжо</span>
+      </div>
+
+      <div class="rating">
+        <img src="star.png" alt="star" class="star">
+        <span class="rate">5</span>
+        <span>•</span>
+        <span class="votes">10 оценка</span>
+      </div>
+
+    <button id="add-to-cart-btn" class="delivery">
+      <img src="cart-icon.png"> Завтра
+    </button>
+    </div>
+  </div>
+<!-- MAIN PRODUCT CARD2 -->
+  <div class="main2">
+    <div class="card">
+      <div class="favorite" id="favorite-heart">
+  <img src="heart.png" alt="жүрек" class="heart-normal">
+  <img src="jurek.png" alt="жүрек hover" class="heart-hover">
+  <img src="violet-heart.png" alt="жүрек full" class="heart-full">
+</div>
+
+
+<a href="dias6.html" class="image-container">
+  <img src="photo1.png" alt="Steel Ball Run" class="product-image">
+        
+  <div class="badge-inside">
+    <div class="badge red">- 24 %</div>
+    <div class="badge orange">распродажа</div>
+  </div>
+</a>
+
+
+      <div class="price-row">
+        <img src="akcia.png" alt="Скидка белгісі" class="akcia-icon">
+        <div class="price">5 290<span>₸</span></div>
+        <div class="old-price">6 790₸</div>
+      </div>
+
+      <div class="title">
+        Steel Ball Run <span class="subtitle">/ Манга ДжоДжо</span>
+      </div>
+
+      <div class="rating">
+        <img src="star.png" alt="star" class="star">
+        <span class="rate">5</span>
+        <span>•</span>
+        <span class="votes">10 оценка</span>
+      </div>
+
+    <button id="add-to-cart-btn" class="delivery">
+      <img src="cart-icon.png"> Завтра
+    </button>
+    </div>
+  </div>
+<script src="dias3.js"></script>
+</body>
+</html>
